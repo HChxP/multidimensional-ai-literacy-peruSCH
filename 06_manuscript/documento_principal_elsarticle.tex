@@ -1,0 +1,155 @@
+%% =============================================================================
+%% Documento principal — Formato elsarticle (Elsevier)
+%% AI Literacy & Connectivist Framework — Quasi-Experimental Study
+%% =============================================================================
+%% COMPILACION:
+%%   pdflatex documento_principal_elsarticle.tex
+%%   bibtex  documento_principal_elsarticle
+%%   pdflatex documento_principal_elsarticle.tex
+%%   pdflatex documento_principal_elsarticle.tex
+%% =============================================================================
+
+\documentclass[preprint,review,12pt]{elsarticle}
+
+%% Opciones de layout para version final (descomentar segun revista):
+%% \documentclass[final,1p,times]{elsarticle}
+%% \documentclass[final,3p,times]{elsarticle}
+%% \documentclass[final,3p,times,twocolumn]{elsarticle}
+%% \documentclass[final,5p,times]{elsarticle}
+%% \documentclass[final,5p,times,twocolumn]{elsarticle}
+
+% --- Language and encoding ----------------------------------------------------
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+
+% --- Paquetes matematicos ----------------------------------------------------
+\usepackage{amssymb}
+\usepackage{amsmath}
+
+% --- Tablas ------------------------------------------------------------------
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{multirow}
+\usepackage{threeparttable}
+\usepackage{adjustbox}
+
+% --- Colores -----------------------------------------------------------------
+\usepackage[dvipsnames]{xcolor}
+
+% --- Hipervinculos -----------------------------------------------------------
+\usepackage[colorlinks=true,linkcolor=blue!60!black,
+            citecolor=blue!60!black,urlcolor=blue!60!black]{hyperref}
+
+% --- Numeracion de lineas (para revision) ------------------------------------
+\usepackage{lineno}
+
+% --- Landscape para tablas grandes -------------------------------------------
+\usepackage{pdflscape}
+
+% --- Figuras: rutas relativas desde elsarticle/ ------------------------------
+\graphicspath{
+  {figuras/}
+}
+
+% --- Comandos auxiliares -----------------------------------------------------
+\newcommand{\foreign}[1]{\textit{#1}}
+
+% --- Nombre de la revista (cambiar segun destino) ----------------------------
+\journal{Social Sciences \& Humanities Open}
+
+% =============================================================================
+\begin{document}
+
+\begin{frontmatter}
+
+% --- Title -------------------------------------------------------------------
+\title{From Instrumental to Integral AI Learning: A Quasi-Experimental Evaluation of a Connectivist Framework for Multidimensional AI Literacy Among University Students}
+
+% --- Autores y afiliaciones --------------------------------------------------
+%% Descomentar y completar con los datos reales:
+%% \author[inst1]{Nombre Apellido\corref{cor1}}
+%% \ead{correo@institucion.edu}
+%% \cortext[cor1]{Corresponding author}
+%%
+%% \author[inst1]{Segundo Autor}
+%% \ead{correo2@institucion.edu}
+%%
+%% \affiliation[inst1]{organization={Department, University},
+%%             city={City},
+%%             postcode={ZIP},
+%%             state={State},
+%%             country={Country}}
+
+\author{}
+
+% --- Abstract ----------------------------------------------------------------
+\begin{abstract}
+University students increasingly adopt artificial intelligence tools for immediate task completion, yet this instrumental engagement rarely translates into genuine understanding of AI's conceptual foundations, ethical implications, or collaborative potential. This study evaluated the effectiveness of a connectivist pedagogical framework designed to bridge this instrumental-to-integral gap by cultivating multidimensional AI literacy --- conceptual understanding, technical skills, ethics and social impact, and collaboration and knowledge transfer --- among undergraduate students at a public university in Lambayeque, Peru. A quasi-experimental design with pre-test (T0), post-test (T1), and four-week follow-up (T2) was implemented with 150 students ($n = 75$ per group) from eight intact classroom sections across six faculty clusters. The 10-week intervention, delivered by four trained facilitators under systematic rotation, comprised networked instructional design, technological mediation, and connectivist assessment. A symmetric measurement architecture was employed: a validated 26-item self-perception scale (Cronbach's $\alpha_{\text{global}} = .953$; CFA: CFI $= .928$, RMSEA $= .066$) and a parallel 26-item objective knowledge test (KR-20 $= .748$). Mixed ANOVAs revealed significant Group $\times$ Time interactions across all dimensions ($p < .001$), with the largest self-perception effects in ethics ($\eta^2_p = .366$) and conceptual understanding (.350). Objective knowledge effects were consistently larger than self-perception effects, with a composite post-test effect of $d = 0.956$ for knowledge versus $d = 0.488$ for self-perception. Effects were partially sustained at four-week follow-up (knowledge $d = 0.690$; self-perception $d = 0.389$), with ethical knowledge showing the highest retention. Self-perception--knowledge alignment strengthened progressively ($r = .870$ to $.911$). While the quasi-experimental design warrants interpretive caution, the convergence of both measurement modalities suggests that connectivist pedagogy represents a promising approach for integral AI education, particularly for the ethical and collaborative competencies most neglected by conventional instruction.
+\end{abstract}
+
+%%Graphical abstract (descomentar si se incluye)
+%\begin{graphicalabstract}
+%\includegraphics{graphical_abstract}
+%\end{graphicalabstract}
+
+%% Research highlights
+% \begin{highlights}
+% \item
+% \item
+% \item
+% \item
+% \end{highlights}
+
+% --- Keywords ----------------------------------------------------------------
+\begin{keyword}
+AI literacy \sep connectivism \sep higher education \sep
+quasi-experimental design \sep ethical competence \sep
+collaborative learning \sep Latin America
+\end{keyword}
+
+\end{frontmatter}
+
+% --- Numeracion de lineas (para revision) ------------------------------------
+\linenumbers
+
+% =============================================================================
+% ARTICLE SECTIONS
+% =============================================================================
+
+\input{introduccion}
+
+\input{metodologia}
+
+\input{resultados}
+
+\input{discusion}
+
+\input{conclusiones}
+
+% =============================================================================
+% DECLARATION OF COMPETING INTERESTS
+% =============================================================================
+
+%\section*{Declaration of competing interests}
+%
+%The authors declare that they have no known competing financial interests
+%or personal relationships that could have appeared to influence the work
+%reported in this article.
+
+% =============================================================================
+% ACKNOWLEDGEMENTS (uncomment if applicable)
+% =============================================================================
+
+%\section*{Acknowledgements}
+%Acknowledgements text.
+
+% =============================================================================
+% BIBLIOGRAPHY
+% =============================================================================
+
+\bibliographystyle{elsarticle-harv}
+\bibliography{referenciasHugo}
+
+\end{document}
